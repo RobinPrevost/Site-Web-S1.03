@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <title>SAÉ S1.03 - Machine virtuelle</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">SAÉ S1.03</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="virtualisation.html">Virtualisation</a></li>
+            <li class="nav-item"><a class="nav-link" href="machine-virtuelle.html">Machine virtuelle</a></li>
+            <li class="nav-item"><a class="nav-link" href="serveur-web.html">Serveur Web</a></li>
+            <li class="nav-item"><a class="nav-link" href="planning.html">Planning</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="container mt-5">
+      <section class="mb-4">
+        <h1>Création de la machine virtuelle</h1>
+        <p>
+          Cette page décrit les étapes de création et de configuration de la
+          machine virtuelle Linux utilisée dans le cadre de la SAÉ S1.03.
+          L’objectif est de mettre en place un environnement stable permettant
+          l’administration du système et l’hébergement d’un serveur web.
+        </p>
+      </section>
+
+      <section class="mb-4">
+        <h2>Création de la machine virtuelle</h2>
+        <p>
+          La machine virtuelle a été créée à l’aide de VMware Workstation.
+          Les ressources matérielles ont été définies de manière à garantir un
+          bon fonctionnement du système tout en restant raisonnables par rapport
+          aux capacités de la machine hôte.
+        </p>
+        <ul>
+          <li>Processeur : 1 à 2 cœurs</li>
+          <li>Mémoire vive : 8 Go</li>
+          <li>Stockage : 8 go de stockage</li>
+        </ul>
+      </section>
+      <section class="mb-4">
+        <h2>Installation du système d’exploitation</h2>
+        <p>
+          Le système d’exploitation installé sur la machine virtuelle est
+          Arch Linux. Cette distribution a été choisie pour son
+          approche minimaliste, permettant une installation personnalisée et
+          une meilleure compréhension des composants du système.
+          De plus robin prevost avait deja utulisé Arch Linux auparavant.
+        </p>
+        <p>
+          L’installation a été réalisée grâce à l'outil Archinstall 
+          et en suivant la documentation officielle,incluant le partitionnement 
+          du disque, l’installation du système de base et la configuration initiale.
+        </p>
+      </section>
+      <section class="mb-4">
+        <h2>Gestion des utilisateurs et des groupes</h2>
+        <p>
+          Afin de respecter un environnement multi-utilisateur, plusieurs
+          comptes ont été créés sur la machine virtuelle.
+        </p>
+        <ul>
+          <li>
+            Un compte administrateur :
+            <strong>admin_gr105_binomeg3</strong>, disposant des droits sudo/d'administrateur
+          </li>
+          <li>
+            Deux comptes utilisateurs :
+            <strong>binomeg3_1</strong> et <strong>binomeg3_2</strong>
+          </li>
+          <li>
+            Un groupe commun :
+            <strong>binomeg3</strong>, permettant de regrouper les utilisateurs
+          </li>
+        </ul>
+        <p>
+          Cette organisation facilite la gestion des droits et reflète un usage
+          réaliste d’un système Linux partagé.
+        </p>
+      </section>
+      <section class="mb-4">
+        <h2>Personnalisation de l’environnement</h2>
+        <p>
+          L’invite de commande (prompt) a été personnalisée afin d’afficher plus clairement
+          le nom de l’utilisateur connecté. Cette personnalisation permet d’identifier
+          clairement le contexte d’utilisation, notamment lors des opérations
+          d’administration système.
+        </p>
+      </section>
+      <section>
+        <h2>Sauvegarde de la machine virtuelle</h2>
+        <p>
+          La machine virtuelle est sauvegardée sous forme de fichiers sur le
+          système hôte. Cette organisation permet de réaliser facilement des
+          copies de sauvegarde et de restaurer l’environnement de travail en cas
+          de problème.
+        </p>
+      </section>
+    </main>
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+      <p>Binôme G3 – Groupe 105 – IUT Paris Rives de Seine</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

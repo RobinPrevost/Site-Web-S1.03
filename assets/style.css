@@ -1,0 +1,44 @@
+@font-face {
+    font-family: upheaval;
+    src: url(font/UpheavalPro.ttf) format("truetype");
+}
+
+body{
+    font-family: "upheaval";
+    letter-spacing: 0.5px; /*ma police d'ecriture etant un peu vielle elle colle les lettre donc pour etre lisible*/
+    background-color: #121212;
+    color: #eaeaea;
+    padding-top: 50px;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+a {
+    color: #4dabf7;
+}
+
+a:hover {
+    color: #82cfff;
+}
+
+main {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.navbar {
+    border-bottom: 1px solid #2a2a2a;
+}
+
+footer {
+    background-color: #0d0d0d;
+    color: #cccccc;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
